@@ -1,6 +1,12 @@
-
 # Project Features
 
 ## Admin Module
 
-Features will be documented here based on the selected Trello user stories.
+\## T-01: Manage Owner Infromation
+
+\- Description: Controlls all the information of Owner
+
+\- User Story: Documented in T-01.txt
+
+\- Status: In Progress
+
