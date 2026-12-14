@@ -1,7 +1,7 @@
 
 User Story ID: T-01
 
-Title: [Write your actual Trello card title]
+Title: Manage Owner Information
 
 User Story:
 
