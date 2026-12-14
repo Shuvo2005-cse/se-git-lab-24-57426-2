@@ -1,0 +1,17 @@
+
+User Story ID: T-01
+
+Title: Manage Owner Information
+
+User Story:
+
+As a admin,
+I want to  Manage owner informations,
+So that I can maintain owner records
+
+Acceptance Criteria:
+
+1. Owner details
+2. Contact information
+3. NID information 
+4. Photos
