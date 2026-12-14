@@ -1,0 +1,20 @@
+User Story ID: T-02
+
+Title: Manage Pet Information
+
+User Story:
+
+As an admin,
+
+I want to add, view, update, search and delete pet information,
+
+So that I can maintain pet profiles.
+
+Acceptance Criteria:
+
+1. Pet details can be added.
+2. Existing pet information can be viewed.
+3. Pet information can be updated.
+4. Pet records can be searched.
+5. Pet records can be deleted.
+6. Pet photos can be managed and displayed.
