@@ -42,3 +42,13 @@
 
 
 
+\### T-04: View Assigned Appointments
+
+\- Role: Veterinarian
+
+\- Requirement ID: VET-03
+
+\- View assigned appointments.
+
+\- Display pet details and appointment dates.
+

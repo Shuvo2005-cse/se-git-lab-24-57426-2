@@ -1,0 +1,16 @@
+User Story ID: T-04
+Requirement ID: VET-03
+
+Title: View Assigned Appointments
+
+User Story:
+
+As a Veterinarian,
+I want to view my assigned appointments,
+So that I can prepare for consultations.
+
+Acceptance Criteria:
+
+1. Assigned appointments are displayed.
+2. Appointments display pet details.
+3. Appointment dates are displayed.
