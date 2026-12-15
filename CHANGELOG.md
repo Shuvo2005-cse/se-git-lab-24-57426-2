@@ -42,3 +42,11 @@
 
 \- Documented assigned appointment viewing criteria.
 
+
+
+\## T-05 - Record Symptoms and Diagnosis
+
+\- Added the T-05 Veterinarian user story.
+
+\- Documented symptoms and diagnosis recording criteria.
+

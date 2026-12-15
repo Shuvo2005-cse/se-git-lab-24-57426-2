@@ -52,3 +52,19 @@
 
 \- Display pet details and appointment dates.
 
+
+
+\### T-05: Record Symptoms and Diagnosis
+
+\- Role: Veterinarian
+
+\- Requirement ID: VET-06
+
+\- Record pet symptoms.
+
+\- Enter diagnosis details.
+
+\- Save the record date.
+
+\- Link the record to the correct pet.
+
