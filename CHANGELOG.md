@@ -26,3 +26,11 @@
 
 \- Updated project feature documentation.
 
+
+
+\## T-03 - Manage Appointment
+
+\- Added the T-03 Admin Manage Appointment user story.
+
+\- Documented appointment management acceptance criteria.
+
