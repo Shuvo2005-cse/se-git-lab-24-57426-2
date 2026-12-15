@@ -1,0 +1,17 @@
+User Story ID: T-05
+Requirement ID: VET-06
+
+Title: Record Symptoms and Diagnosis
+
+User Story:
+
+As a Veterinarian,
+I want to record symptoms and diagnosis,
+So that I can document the pet's health condition.
+
+Acceptance Criteria:
+
+1. Symptoms can be entered.
+2. Diagnosis details can be recorded.
+3. The record date is saved.
+4. Symptoms and diagnosis are saved under the correct pet.
