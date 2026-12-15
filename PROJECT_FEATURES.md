@@ -24,3 +24,21 @@
 
 \- Status: In Progress
 
+
+
+\## T-03: Manage Appointment
+
+\- Role: Admin
+
+\- View appointment information.
+
+\- Create, update and cancel appointments.
+
+\- Manage appointment schedules.
+
+\- Assign veterinarians to appointments.
+
+\- Track appointment status.
+
+
+
