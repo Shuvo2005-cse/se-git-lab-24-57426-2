@@ -34,3 +34,11 @@
 
 \- Documented appointment management acceptance criteria.
 
+
+
+\## T-04 - View Assigned Appointments
+
+\- Added the T-04 Veterinarian user story.
+
+\- Documented assigned appointment viewing criteria.
+
