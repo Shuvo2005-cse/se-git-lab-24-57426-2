@@ -50,3 +50,11 @@
 
 \- Documented symptoms and diagnosis recording criteria.
 
+
+
+\## T-06 - Create Prescriptions
+
+\- Added the T-06 Veterinarian user story.
+
+\- Documented prescription creation criteria.
+
