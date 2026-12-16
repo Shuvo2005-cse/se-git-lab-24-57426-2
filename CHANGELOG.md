@@ -98,3 +98,11 @@
 
 \- Documented grooming status update criteria.
 
+
+
+\## T-12 - Add Grooming Notes
+
+\- Added the T-12 Groomer user story.
+
+\- Documented grooming notes criteria.
+

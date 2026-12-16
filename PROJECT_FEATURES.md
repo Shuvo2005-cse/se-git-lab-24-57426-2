@@ -154,3 +154,17 @@
 
 \- Save the updated status.
 
+
+
+\### T-12: Add Grooming Notes
+
+\- Role: Groomer
+
+\- Requirement ID: GRO-07
+
+\- Add grooming notes.
+
+\- Document pet grooming condition.
+
+\- Save notes under the correct pet record.
+
