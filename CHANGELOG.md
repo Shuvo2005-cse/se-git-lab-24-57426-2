@@ -106,3 +106,11 @@
 
 \- Documented grooming notes criteria.
 
+
+
+\## T-13 - View My Pet Profiles
+
+\- Added the T-13 Pet Owner user story.
+
+\- Documented pet profile viewing criteria.
+

@@ -168,3 +168,17 @@
 
 \- Save notes under the correct pet record.
 
+
+
+\### T-13: View My Pet Profiles
+
+\- Role: Pet Owner
+
+\- Requirement ID: OWN-03
+
+\- View personal pet profiles.
+
+\- Display pet information.
+
+\- Show only pets associated with the owner's account.
+

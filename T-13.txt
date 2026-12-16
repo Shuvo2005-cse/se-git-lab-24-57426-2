@@ -1,0 +1,16 @@
+User Story ID: T-13
+Requirement ID: OWN-03
+
+Title: View My Pet Profiles
+
+User Story:
+
+As a Pet Owner,
+I want to view my pet profiles,
+So that I can check my pets' information.
+
+Acceptance Criteria:
+
+1. Pet Owner can view pets associated with their account.
+2. Pet details are displayed.
+3. Pets belonging to other owners are not displayed.
