@@ -1,0 +1,16 @@
+User Story ID: T-07
+Requirement ID: REC-03
+
+Title: Register New Pet Owners
+
+User Story:
+
+As a Receptionist,
+I want to register new pet owners,
+So that I can maintain customer information.
+
+Acceptance Criteria:
+
+1. Owner details can be entered.
+2. Owner contact information can be recorded.
+3. Owner details are saved.

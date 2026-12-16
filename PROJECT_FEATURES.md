@@ -82,3 +82,17 @@
 
 \- Specify medicine dosage and duration.
 
+
+
+\### T-07: Register New Pet Owners
+
+\- Role: Receptionist
+
+\- Requirement ID: REC-03
+
+\- Register new pet owners.
+
+\- Record owner details.
+
+\- Save owner contact information.
+
