@@ -66,3 +66,11 @@
 
 \- Documented pet owner registration criteria.
 
+
+
+\## T-08 - Register New Pets
+
+\- Added the T-08 Receptionist user story.
+
+\- Documented pet registration criteria.
+
