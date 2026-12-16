@@ -1,0 +1,16 @@
+User Story ID: T-11
+Requirement ID: GRO-06
+
+Title: Update Grooming Status
+
+User Story:
+
+As a Groomer,
+I want to update grooming status,
+So that I can track service progress.
+
+Acceptance Criteria:
+
+1. Current grooming status can be viewed.
+2. Grooming status can be changed.
+3. Updated grooming status is saved.
