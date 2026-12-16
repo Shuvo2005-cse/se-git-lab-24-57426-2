@@ -82,3 +82,11 @@
 
 \- Documented pet appointment creation criteria.
 
+
+
+\## T-10 - View Assigned Grooming Appointments
+
+\- Added the T-10 Groomer user story.
+
+\- Documented grooming appointment viewing criteria.
+

@@ -1,0 +1,16 @@
+User Story ID: T-10
+Requirement ID: GRO-03
+
+Title: View Assigned Grooming Appointments
+
+User Story:
+
+As a Groomer,
+I want to view assigned grooming appointments,
+So that I can prepare for scheduled services.
+
+Acceptance Criteria:
+
+1. Assigned grooming appointments are displayed.
+2. Appointment list displays pet details.
+3. Grooming appointment dates are displayed.
