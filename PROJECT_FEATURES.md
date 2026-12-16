@@ -68,3 +68,17 @@
 
 \- Link the record to the correct pet.
 
+
+
+\### T-06: Create Prescriptions
+
+\- Role: Veterinarian
+
+\- Requirement ID: VET-08
+
+\- Create prescriptions for pets.
+
+\- Record medicine names.
+
+\- Specify medicine dosage and duration.
+

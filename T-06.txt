@@ -1,0 +1,17 @@
+User Story ID: T-06
+Requirement ID: VET-08
+
+Title: Create Prescriptions
+
+User Story:
+
+As a Veterinarian,
+I want to create prescriptions,
+So that I can recommend appropriate medicines.
+
+Acceptance Criteria:
+
+1. Medicine name can be entered.
+2. Medicine dosage can be recorded.
+3. Medicine duration can be recorded.
+4. Prescription details are saved for the relevant pet.
