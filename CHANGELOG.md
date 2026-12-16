@@ -114,3 +114,11 @@
 
 \- Documented pet profile viewing criteria.
 
+
+
+\## T-14 - View My Pet Appointments
+
+\- Added the T-14 Pet Owner user story.
+
+\- Documented pet appointment viewing criteria.
+
