@@ -1,0 +1,16 @@
+User Story ID: T-14
+Requirement ID: OWN-05
+
+Title: View My Pet Appointments
+
+User Story:
+
+As a Pet Owner,
+I want to view my pet appointments,
+So that I can track scheduled consultations.
+
+Acceptance Criteria:
+
+1. Pet Owner can view their pet appointments.
+2. Appointment dates are displayed.
+3. Assigned veterinarian information is displayed.

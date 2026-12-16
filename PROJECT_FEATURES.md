@@ -182,3 +182,17 @@
 
 \- Show only pets associated with the owner's account.
 
+
+
+\### T-14: View My Pet Appointments
+
+\- Role: Pet Owner
+
+\- Requirement ID: OWN-05
+
+\- View pet appointments.
+
+\- Display appointment dates.
+
+\- Display assigned veterinarian information.
+
