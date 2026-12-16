@@ -1,0 +1,16 @@
+User Story ID: T-12
+Requirement ID: GRO-07
+
+Title: Add Grooming Notes
+
+User Story:
+
+As a Groomer,
+I want to add grooming notes,
+So that I can document the pet's grooming condition.
+
+Acceptance Criteria:
+
+1. Grooming notes can be entered.
+2. Notes can be saved.
+3. Notes are saved under the correct pet record.
