@@ -140,3 +140,17 @@
 
 \- Display grooming appointment dates.
 
+
+
+\### T-11: Update Grooming Status
+
+\- Role: Groomer
+
+\- Requirement ID: GRO-06
+
+\- View current grooming status.
+
+\- Update grooming status.
+
+\- Save the updated status.
+
