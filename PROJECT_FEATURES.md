@@ -96,3 +96,17 @@
 
 \- Save owner contact information.
 
+
+
+\### T-08: Register New Pets
+
+\- Role: Receptionist
+
+\- Requirement ID: REC-04
+
+\- Register new pets.
+
+\- Record pet details.
+
+\- Associate each pet with the correct owner.
+
