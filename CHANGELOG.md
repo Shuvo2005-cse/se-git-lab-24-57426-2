@@ -74,3 +74,11 @@
 
 \- Documented pet registration criteria.
 
+
+
+\## T-09 - Create Pet Appointments
+
+\- Added the T-09 Receptionist user story.
+
+\- Documented pet appointment creation criteria.
+

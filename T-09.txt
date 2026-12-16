@@ -1,0 +1,17 @@
+User Story ID: T-09
+Requirement ID: REC-07
+
+Title: Create Pet Appointments
+
+User Story:
+
+As a Receptionist,
+I want to create pet appointments,
+So that I can schedule veterinary consultations.
+
+Acceptance Criteria:
+
+1. A pet can be selected.
+2. Preferred appointment date can be entered.
+3. An assigned veterinarian can be selected.
+4. Pet, preferred date and assigned veterinarian are recorded.
