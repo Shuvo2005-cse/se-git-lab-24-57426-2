@@ -126,3 +126,17 @@
 
 \- Assign a veterinarian.
 
+
+
+\### T-10: View Assigned Grooming Appointments
+
+\- Role: Groomer
+
+\- Requirement ID: GRO-03
+
+\- View assigned grooming appointments.
+
+\- Display pet details.
+
+\- Display grooming appointment dates.
+
