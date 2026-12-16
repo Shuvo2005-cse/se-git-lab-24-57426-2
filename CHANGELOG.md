@@ -90,3 +90,11 @@
 
 \- Documented grooming appointment viewing criteria.
 
+
+
+\## T-11 - Update Grooming Status
+
+\- Added the T-11 Groomer user story.
+
+\- Documented grooming status update criteria.
+
