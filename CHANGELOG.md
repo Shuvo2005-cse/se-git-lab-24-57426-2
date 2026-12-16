@@ -122,3 +122,11 @@
 
 \- Documented pet appointment viewing criteria.
 
+
+
+\## T-15 - View Vaccination Records
+
+\- Added the T-15 Pet Owner user story.
+
+\- Documented vaccination record viewing criteria.
+
