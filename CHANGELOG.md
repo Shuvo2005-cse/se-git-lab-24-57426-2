@@ -58,3 +58,11 @@
 
 \- Documented prescription creation criteria.
 
+
+
+\## T-07 - Register New Pet Owners
+
+\- Added the T-07 Receptionist user story.
+
+\- Documented pet owner registration criteria.
+
