@@ -1,0 +1,17 @@
+User Story ID: T-15
+Requirement ID: OWN-06
+
+Title: View Vaccination Records
+
+User Story:
+
+As a Pet Owner,
+I want to view vaccination records,
+So that I can track my pets' vaccination history.
+
+Acceptance Criteria:
+
+1. Vaccination records of the owner's pets are displayed.
+2. Vaccine names are displayed.
+3. Vaccination dates are displayed.
+4. Next due dates are displayed.

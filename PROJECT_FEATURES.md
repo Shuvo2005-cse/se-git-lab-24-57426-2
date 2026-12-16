@@ -196,3 +196,19 @@
 
 \- Display assigned veterinarian information.
 
+
+
+\### T-15: View Vaccination Records
+
+\- Role: Pet Owner
+
+\- Requirement ID: OWN-06
+
+\- View pet vaccination records.
+
+\- Display vaccine names.
+
+\- Display vaccination dates.
+
+\- Display next due dates.
+
