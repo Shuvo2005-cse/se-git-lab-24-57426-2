@@ -110,3 +110,19 @@
 
 \- Associate each pet with the correct owner.
 
+
+
+\### T-09: Create Pet Appointments
+
+\- Role: Receptionist
+
+\- Requirement ID: REC-07
+
+\- Create veterinary appointments.
+
+\- Select the relevant pet.
+
+\- Record preferred appointment date.
+
+\- Assign a veterinarian.
+
